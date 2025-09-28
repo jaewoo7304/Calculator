@@ -34,3 +34,6 @@ key 값(키보드 입력값)이 0~9, 연산자, 등호, 엔터, 백스페이스,
 - eval() : calculation 문자열에 포함된 연산을 수행
 - resultDisplay.value = Number(result).toLocaleString(); : 계산 결과값을 숫자로 바꾸고 , 를 포함하는 문자열로 바꿔서 화면에 띄우기
 - const value = button.textContent; : 클릭된 버튼의 텍스트를 value에 저장
+---
+### 수정해야 할 점
+- 계산식이 길어지면 뒤에 입력한 계산식이 calculationDisplay에 보이지 않음
