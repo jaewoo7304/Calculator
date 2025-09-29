@@ -39,7 +39,7 @@ function processInput(value){
         resultDisplay.value = result;
     } else if(value === "="){
         try{
-            result = eval(calculation);
+            //result = eval(calculation);
             resultDisplay.value = Number(result).toLocaleString();
         } catch {
             resultDisplay.value = "ERROR";
